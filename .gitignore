@@ -32,6 +32,8 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
+!backend/.env.example
 
 # vercel
 .vercel
@@ -43,3 +45,5 @@ next-env.d.ts
 /backend/venv/
 /backend/.env
 /backend/__pycache__/
+**/__pycache__/
+*.py[cod]
